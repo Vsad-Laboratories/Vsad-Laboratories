@@ -68,48 +68,6 @@
 
 <br>
 
-<!-- PROJECT PORTFOLIO -->
-<h2 align="left" style="color: #8B5CF6; font-family: 'Fira Code', monospace; border-bottom: 2px solid #3B3E52; padding-bottom: 8px; margin-top: 30px;">📂 Strategic Artifacts & Project Portfolio</h2>
-
-<table width="100%" style="background-color: #08080C; border: 1px solid #3B3E52; border-collapse: collapse; font-family: 'Fira Code', monospace; font-size: 0.95em;">
-  <thead>
-    <tr style="background-color: #0E0F17; border-bottom: 2px solid #3B3E52; color: #8B5CF6;">
-      <th align="left" style="padding: 10px; border-right: 1px solid #3B3E52;">Project ID</th>
-      <th align="left" style="padding: 10px; border-right: 1px solid #3B3E52;">Category</th>
-      <th align="left" style="padding: 10px; border-right: 1px solid #3B3E52;">Description</th>
-      <th align="center" style="padding: 10px;">Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr style="border-bottom: 1px solid #1F222E;">
-      <td style="color: #8B5CF6; border-right: 1px solid #3B3E52; padding: 10px; font-weight: bold;"> --- </td>
-      <td style="color: #E2E8F0; border-right: 1px solid #3B3E52; padding: 10px;"> b--b</td>
-      <td style="color: #E2E8F0; padding: 10px;">b --- b</td>
-      <td align="center" style="padding: 10px;"><span style="color: #8B5CF6; font-weight: bold;">NO Status</span></td>
-    </tr>
-    <tr style="border-bottom: 1px solid #1F222E;">
-      <td style="color: #8B5CF6; border-right: 1px solid #3B3E52; padding: 10px; font-weight: bold;">SLOTER COMPILER</td>
-      <td style="color: #E2E8F0; border-right: 1px solid #3B3E52; padding: 10px;">Language Engineering and R&D</td>
-      <td style="color: #E2E8F0; padding: 10px;">Custom systems language & high-performance compiler backend.</td>
-      <td align="center" style="padding: 10px;"><span style="color: #8B5CF6; font-weight: bold;">⚡ ACTIVE in Development</span></td>
-    </tr>
-    <tr style="border-bottom: 1px solid #1F222E;">
-      <td style="color: #8B5CF6; border-right: 1px solid #3B3E52; padding: 10px; font-weight: bold;"> --- </td>
-      <td style="color: #E2E8F0; border-right: 1px solid #3B3E52; padding: 10px;"> b --- b </td>
-      <td style="color: #E2E8F0; padding: 10px;"> b -- b</td>
-      <td align="center" style="padding: 10px;"><span style="color: #8B5CF6; font-weight: bold;"> NO Status </span></td>
-    </tr>
-    <tr>
-      <td style="color: #8B5CF6; border-right: 1px solid #3B3E52; padding: 10px; font-weight: bold;">ProveX</td>
-      <td style="color: #E2E8F0; border-right: 1px solid #3B3E52; padding: 10px;">Crypto Competition Event Management Platform</td>
-      <td style="color: #E2E8F0; padding: 10px;">High-concurrency hackathon/competition scaling platform.</td>
-      <td align="center" style="padding: 10px;"><span style="color: #EF4444; font-weight: bold;">🔒 For Sale Contact NE :) </span></td>
-    </tr>
-  </tbody>
-</table>
-
-<br>
-
 <!-- TECH MATRIX -->
 <h2 align="left" style="color: #8B5CF6; font-family: 'Fira Code', monospace; border-bottom: 2px solid #3B3E52; padding-bottom: 8px; margin-top: 30px;">💻 TACTICAL TECH MATRIX (68+ STACKS)</h2>
 
@@ -222,21 +180,6 @@
 
 <br>
 
-<!-- COMMAND CENTER -->
-<h2 align="left" style="color: #8B5CF6; font-family: 'Fira Code', monospace; border-bottom: 2px solid #3B3E52; padding-bottom: 8px; margin-top: 30px;">📍 COMMAND CENTER</h2>
-
-| RESOURCE REGISTRY | PURPOSE &amp; FOCUS AREA |
-|---|---|
-| **VSAD Master Index** | Central navigation hub for all operational directories. |
-| **VSAD Command Hierarchy** | Complete organizational layout and clearance list. |
-| **Company OS** | Core operating procedures, frameworks, and system protocols. |
-| **Vision &amp; Strategy** | Long-term tactical roadmap and technological horizons. |
-| **Economic Dashboard** | Financial stream ledger, projections, and ARR trackers. |
-| **VSAD Earning Methods** | 12 comprehensive revenue generation playbooks. |
-| **Active Ops Dashboard** | Real-time project status and deployment priorities. |
-| **Research Command Center** | Progress matrices for hypersonics, robotics, and neural nets. |
-
-<br>
 
 <!-- PROPRIETARY FOOTER WITH BYEBYE ASCII -->
 <div align="center">
