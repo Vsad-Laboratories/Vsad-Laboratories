@@ -33,7 +33,7 @@
 <br>
 
 <!-- COMMAND COMMUNICATION HUBS (AWESOME COMPONENT INTERACTIVE CARDS) -->
-<h2 align="left" style="color: #8B5CF6; font-family: 'Fira Code', monospace; border-bottom: 2px solid #3B3E52; padding-bottom: 8px;">📡 COMMAND COMMUNICATION HUBS</h2>
+<h2 align="left" style="color: #8B5CF6; font-family: 'Fira Code', monospace; border-bottom: 2px solid #3B3E52; padding-bottom: 8px;">📡 Socials</h2>
 
 <table width="100%" border="0" cellpadding="8" style="background-color: #08080C; border-collapse: collapse; text-align: center;">
   <tr>
@@ -69,7 +69,7 @@
 <br>
 
 <!-- TECH MATRIX -->
-<h2 align="left" style="color: #8B5CF6; font-family: 'Fira Code', monospace; border-bottom: 2px solid #3B3E52; padding-bottom: 8px; margin-top: 30px;">💻 TACTICAL TECH MATRIX (68+ STACKS)</h2>
+<h2 align="left" style="color: #8B5CF6; font-family: 'Fira Code', monospace; border-bottom: 2px solid #3B3E52; padding-bottom: 8px; margin-top: 30px;">💻 Tech Stack (68+)</h2>
 
 <table width="100%" style="background-color: #08080C; border: 1px solid #3B3E52; border-collapse: collapse; font-family: 'Fira Code', monospace; font-size: 0.95em; color: #E2E8F0;">
   <tr style="background-color: #0E0F17; border-bottom: 1px solid #3B3E52;">
@@ -139,7 +139,7 @@
 <br>
 
 <details>
-  <summary style="font-family: 'Fira Code', monospace; color: #8B5CF6; font-size: 1.1em; font-weight: bold; cursor: pointer; outline: none;">📦 COLLAPSIBLE EXTENDED TOOLCHAIN</summary>
+  <summary style="font-family: 'Fira Code', monospace; color: #8B5CF6; font-size: 1.1em; font-weight: bold; cursor: pointer; outline: none;">📦 Collapsible ToolChain</summary>
   <div style="background-color: #08080C; border: 1px solid #3B3E52; padding: 15px; margin-top: 10px; border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.9em; color: #E2E8F0;">
     <table width="100%" style="border-collapse: collapse;">
       <tr style="border-bottom: 1px solid #1F222E;">
